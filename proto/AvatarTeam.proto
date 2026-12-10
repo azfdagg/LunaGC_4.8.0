@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (MKHABAICMMB)
+message AvatarTeam {
+  string team_name = 7;
+  repeated uint64 avatar_guid_list = 13;
+}

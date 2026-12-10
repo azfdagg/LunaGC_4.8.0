@@ -1,0 +1,15 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "SceneWeaponInfo.proto";
+import "SceneReliquaryInfo.proto";
+
+// CmdId: 9523
+message AvatarEquipChangeNotify {
+  SceneWeaponInfo weapon = 4;
+  uint64 avatar_guid = 6;
+  uint32 item_id = 9;
+  uint64 equip_guid = 10;
+  uint32 equip_type = 12;
+  SceneReliquaryInfo reliquary = 14;
+}

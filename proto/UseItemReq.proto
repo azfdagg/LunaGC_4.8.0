@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8404
+message UseItemReq {
+  uint32 option_idx = 2;
+  uint64 target_guid = 3;
+  uint64 guid = 4;
+  uint32 count = 7;
+  bool is_enter_mp_dungeon_team = 15;
+}

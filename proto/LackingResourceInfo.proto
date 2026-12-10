@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.7.0
+message LackingResourceInfo {
+  repeated uint32 PDFBJCPKGAD = 1;
+  map<uint32, uint32> JHOJDJGELLK = 2;
+  repeated uint32 GEPBOPLIEMB = 3;
+  map<uint32, uint32> KBEAGMAGFPD = 4;
+  repeated uint32 NGBJMLNHLBB = 5;
+  map<uint32, uint32> GJBFBFOCLJL = 6;
+  repeated uint32 IFLMBHBHLMC = 7;
+  repeated uint32 PLGICBELJNB = 8;
+  repeated uint32 FOIHNLFBPFI = 9;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityInvokeEntryHead.proto";
+import "ForwardType.proto";
+import "AbilityInvokeArgument.proto";
+
+// 4.8.0 (EJMKNHDPOLE)
+message AbilityInvokeEntry {
+  uint32 entity_id = 1;
+  uint32 event_id = 2;
+  bytes ability_data = 3;
+  ForwardType forward_type = 4;
+  bool is_ignore_auth = 9;
+  double total_tick_time = 11;
+  uint32 forward_peer = 13;
+  AbilityInvokeArgument argument_type = 14;
+  AbilityInvokeEntryHead head = 15;
+}

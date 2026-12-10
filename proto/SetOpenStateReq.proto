@@ -1,0 +1,7 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+message SetOpenStateReq {
+  uint32 key = 5;
+  bool value = 8;
+}

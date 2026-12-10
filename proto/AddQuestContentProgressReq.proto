@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25657
+// 4.8.0 (BDOAHLHMCFP)
+message AddQuestContentProgressReq {
+  uint32 content_type = 1;
+  uint32 param = 10;
+  uint32 add_progress = 14;
+}

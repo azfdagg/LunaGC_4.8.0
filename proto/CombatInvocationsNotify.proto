@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "CombatInvokeEntry.proto";
+
+// 4.8.0 (KHOEFIPFACB, CmdId: 25474)
+message CombatInvocationsNotify {
+  repeated CombatInvokeEntry invoke_list = 1;
+}

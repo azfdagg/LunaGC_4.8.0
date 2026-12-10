@@ -1,0 +1,15 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarEnterSceneInfo.proto";
+import "TeamEnterSceneInfo.proto";
+import "MPLevelEntityInfo.proto";
+
+// 4.8.0 (ADALOEEGIPH, CmdId: 27195)
+message PlayerEnterSceneInfoNotify {
+  repeated AvatarEnterSceneInfo avatar_enter_info = 2;
+  TeamEnterSceneInfo team_enter_info = 5;
+  uint32 cur_avatar_entity_id = 6;
+  uint32 enter_scene_token = 8;
+  MPLevelEntityInfo mp_level_entity_info = 10;
+}

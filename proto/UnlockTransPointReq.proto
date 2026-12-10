@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26826
+// 4.8.0
+message UnlockTransPointReq {
+  uint32 scene_id = 4;
+  uint32 point_id = 9;
+}

@@ -1,0 +1,23 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChildQuest.proto";
+import "InferencePageInfo.proto";
+import "ParentQuestRandomInfo.proto";
+
+// 4.8.0 (IEEALEKFBOC)
+message ParentQuest {
+  uint32 parent_quest_state = 1;
+  uint32 parent_quest_id = 2;
+  repeated ChildQuest child_quest_list = 3;
+  uint32 quest_var_seq = 4;
+  repeated InferencePageInfo inference_page_list = 6;
+  uint64 video_key = 7;
+  ParentQuestRandomInfo random_info = 9;
+  bool is_random = 10;
+  repeated int32 quest_var = 11;
+  bool is_finished = 12;
+  map<uint32, uint32> time_var_map = 13;
+  bool CFBIKGHILAC = 14;
+  uint32 accept_time = 15;
+}

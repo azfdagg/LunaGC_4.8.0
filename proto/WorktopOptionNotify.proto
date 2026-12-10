@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 581
+// 4.8.0 (DGKGFFNEGLB)
+message WorktopOptionNotify {
+  uint32 gadget_entity_id = 4;
+  repeated uint32 option_list = 6;
+}

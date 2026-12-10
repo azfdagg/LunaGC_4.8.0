@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 20144
+message EvtAvatarLockChairReq {
+  uint64 chair_id = 3;
+  int32 direction = 13;
+  Vector position = 15;
+}

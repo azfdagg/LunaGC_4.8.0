@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27181
+// 4.8.0 (GFLGFGNNFKI)
+message SceneTransToPointRsp {
+  uint32 scene_id = 12;
+  int32 retcode = 13;
+  uint32 point_id = 14;
+}

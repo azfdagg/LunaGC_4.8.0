@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.7.0
+message GachaWishRsp {
+  uint32 gacha_schedule_id = 1;
+  uint32 gacha_type = 11;
+  int32 retcode = 9;
+  uint32 wishItemId = 4;
+  uint32 wishMaxProgress = 5;
+  uint32 wishProgress = 7;
+}

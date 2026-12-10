@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29472
+// 4.8.0 (GLGOLEHEHMF)
+message EnterWorldAreaReq {
+  uint32 area_type = 6;
+  uint32 area_id = 11;
+}

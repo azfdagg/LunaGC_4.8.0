@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Achievement.proto";
+
+message AchievementAllDataNotify {
+    // CmdId: 3199
+    repeated uint32 reward_taken_goal_id_list = 1;
+    repeated Achievement achievement_list = 11;
+}

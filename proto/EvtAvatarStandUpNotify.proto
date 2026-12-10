@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24783
+message EvtAvatarStandUpNotify {
+  int32 perform_id = 1;
+  int32 direction = 2;
+  uint64 chair_id = 4;
+  uint32 entity_id = 9;
+}

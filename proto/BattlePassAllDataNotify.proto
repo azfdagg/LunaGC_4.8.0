@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "BattlePassMission.proto";
+import "BattlePassSchedule.proto";
+
+// 4.8.0
+// CmdId: 7655
+message BattlePassAllDataNotify {
+    repeated BattlePassMission mission_list = 2;
+    bool have_cur_schedule = 10;
+    BattlePassSchedule cur_schedule = 11;
+}

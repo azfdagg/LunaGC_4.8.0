@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ObstacleInfo.proto";
+
+// CmdId: 2382
+// 4.8.0 (LDPONJEODDA)
+message PathfindingEnterSceneReq {
+  uint32 scene_id = 1;
+  repeated ObstacleInfo obstacles = 2;
+  uint32 version = 6;
+  bool is_editor = 7;
+  uint32 AHCEEHFPDFO = 8;
+  repeated int32 FNMLAKOPPNA = 12;
+  uint32 FHIFPHJNIJO = 13;
+}

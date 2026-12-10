@@ -1,0 +1,14 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "PathStatusType.proto";
+
+// CmdId: 2381
+// 4.8.0 (BCGOMPMMNLI)
+message QueryPathRsp {
+  int32 query_id = 5;
+  repeated Vector corners = 6;
+  int32 retcode = 11;
+  PathStatusType query_status = 12;
+}

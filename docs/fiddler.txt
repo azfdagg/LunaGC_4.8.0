@@ -1,0 +1,40 @@
+import System;
+import System.Windows.Forms;
+import Fiddler;
+
+class Handlers
+{
+    static function OnBeforeRequest(oSession: Session) {
+        // Обрабатываем HTTPS-туннели для доменов игры
+        if (oSession.HTTPMethodIs("CONNECT")) {
+            if (oSession.host.EndsWith(".yuanshen.com") || 
+                oSession.host.EndsWith(".hoyoverse.com") || 
+            oSession.host.EndsWith(".mihoyo.com")) {
+                oSession["x-replywithtunnel"] = "FakeTunnel";
+            }
+            return;
+        }
+
+        // Перенаправляем все запросы игры на локальный Grasscutter (порт 8088)
+        if (oSession.host.EndsWith(".yuanshen.com") || 
+            oSession.host.EndsWith(".hoyoverse.com") || 
+        oSession.host.EndsWith(".mihoyo.com")) {
+            
+            // Игнорируем проверку сертификата со стороны самого Fiddler
+            oSession["x-overrideSslProtocols"] = "ssl3;tls1.0;tls1.1;tls1.2";
+            oSession["ui-color"] = "green";
+            
+            // Переписываем адрес на HTTP 127.0.0.1:8088
+            oSession.fullUrl = "http://127.0.0.1:8088" + oSession.PathAndQuery;
+        }
+    }
+
+    static function OnBeforeResponse(oSession: Session) {
+        // Оставляем пустым для стабильной работы
+    }
+
+    static function Main() {
+        var today: Date = new Date();
+        FiddlerObject.StatusText = "Redirector (127.0.0.1:8088) loaded at: " + today;
+    }
+}

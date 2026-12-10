@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "VehicleLocationInfo.proto";
+import "PlayerLocationInfo.proto";
+
+// CmdId: 29733
+// 4.8.0 (LLPAOHFNEAH)
+message ScenePlayerLocationNotify {
+  repeated VehicleLocationInfo vehicle_loc_list = 1;
+  uint32 scene_id = 7;
+  repeated PlayerLocationInfo player_loc_list = 15;
+}

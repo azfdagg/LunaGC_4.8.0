@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LackingResourceInfo.proto";
+
+// 4.7.0
+message GetQuestLackingResourceRsp {
+  LackingResourceInfo BCOAJLAHNNM = 4;
+  int32 retcode = 5;
+  uint32 quest_id = 15;
+}

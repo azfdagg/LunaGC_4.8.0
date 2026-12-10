@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlayerLocationInfo.proto";
+import "PlayerWorldLocationInfo.proto";
+
+// CmdId: 6811
+// 4.8.0 (IOKLFMFJMNP)
+message WorldPlayerLocationNotify {
+  repeated PlayerLocationInfo player_loc_list = 3;
+  repeated PlayerWorldLocationInfo player_world_loc_list = 13;
+}

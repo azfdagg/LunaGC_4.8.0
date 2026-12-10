@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarInfo.proto";
+
+// CmdId: 1501
+// 4.8.0 (FCMAOODJJCA)
+message AvatarAddNotify {
+  AvatarInfo avatar = 5;
+  bool is_in_team = 15;
+}

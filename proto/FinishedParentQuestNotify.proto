@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "ParentQuest.proto";
+
+// 4.8.0 (HHPFFOKAJFO, CmdId: 2779)
+message FinishedParentQuestNotify {
+  repeated ParentQuest parent_quest_list = 7;
+}
+  

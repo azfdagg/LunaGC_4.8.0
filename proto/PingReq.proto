@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+message PingReq {
+  uint32 LKECBPMCNDA = 4;
+  uint32 EDOEENGNEEO = 8;
+  double total_tick_time = 10;
+  uint64 NHLLKPHMFGP = 11;
+  bytes KELPOFFJFID = 13;
+  uint32 PICBBJJEFGI = 14;
+  float ue_time = 15;
+}

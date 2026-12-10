@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InferenceWordInfo.proto";
+
+// 4.7.0
+message InferencePageInfo {
+  repeated InferenceWordInfo unlock_word_list = 11;
+  uint32 page_id = 6;
+}

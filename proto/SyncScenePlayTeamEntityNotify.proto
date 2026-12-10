@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlayTeamEntityInfo.proto";
+
+// 4.8.0 (LIGCDIHECGN, CmdId: 2895)
+message SyncScenePlayTeamEntityNotify {
+  repeated PlayTeamEntityInfo entity_info_list = 3;
+  uint32 scene_id = 4;
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (JCGDKPMDBNM, CmdId: 21696)
+message PlayerSetPauseReq {
+  bool is_paused = 3;
+}

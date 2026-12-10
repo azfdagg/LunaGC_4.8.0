@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "UnionCmd.proto";
+
+// 4.8.0 (CJDAPNDCKNM, CmdId: 21127)
+message UnionCmdNotify {
+  repeated UnionCmd cmd_list = 7;
+}

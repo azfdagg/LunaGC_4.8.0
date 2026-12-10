@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// 4.8.0 (PNKENDOKKPP)
+message PlayerLocationInfo {
+  Vector rot = 10;
+  uint32 uid = 12;
+  Vector pos = 13;
+}

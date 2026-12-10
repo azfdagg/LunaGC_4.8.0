@@ -1,0 +1,30 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+message GetPlayerTokenReq {
+  uint32 GPPLFIKODNB = 1;
+  uint32 OIBBBIDLFKI = 2;
+  string GENOCKAMIID = 3;
+  uint32 MCIONDPAMOO = 4;
+  uint32 ILIJBECFDIJ = 5;
+  string NKMCDKFIJAO = 6;
+  string HDLPJKCEEFC = 7;
+  uint32 OAKNALMFHDP = 8;
+  string AHINOGHJOIA = 9;
+  string NDBFGKEMPAD = 10;
+  string MHNBFEDAEHK = 11;
+  string DHNGJBOKLBC = 12;
+  uint32 OGKILMKMBPB = 13;
+  bool is_guest = 14;
+  string GDEAPOIJJEP = 15;
+  uint32 FBIIKDCEJGF = 43;
+  string KCCJDALHGFM = 251;
+  string MHCNFLDPGGI = 307;
+  string BJOELLABHCO = 450;
+  uint32 MDLAABOHJCL = 470;
+  string GHNCBAEJJHD = 647;
+  uint32 KMBCOJHHCLK = 1226;
+  string PGGEKHIBLGL = 1419;
+  uint32 HFFJPFLJFFB = 1465;
+  uint32 FBILBLHPNBO = 1548;
+}

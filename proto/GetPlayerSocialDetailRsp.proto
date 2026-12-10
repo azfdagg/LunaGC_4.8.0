@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "SocialDetail.proto";
+
+// 4.7.0 ?
+message GetPlayerSocialDetailRsp {
+  SocialDetail detail_data = 13;
+  int32 retcode = 6;
+}

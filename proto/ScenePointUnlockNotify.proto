@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20231
+// 4.8.0 (COAFJFEALCE)
+message ScenePointUnlockNotify {
+  repeated uint32 DGFPDBCEBHH = 8;
+  repeated uint32 point_list = 11;
+  repeated uint32 unhide_point_list = 2;
+  repeated uint32 NEAHFHGMEKK = 15;
+  uint32 scene_id = 9;
+}

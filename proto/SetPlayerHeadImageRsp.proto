@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "ProfilePicture.proto";
+
+// 4.7.0
+message SetPlayerHeadImageRsp {
+  int32 retcode = 9;
+  ProfilePicture profile_picture = 10;
+}

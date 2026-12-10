@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Runtime
+config.json
+cache/
+data/
+logs/
+packets/
+plugins/
+resources/
+
+# Compiled jars
+/*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

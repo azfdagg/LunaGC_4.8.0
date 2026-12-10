@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (MLMAMCNIDHJ)
+message AbilityInvokeEntryHead {
+  int32 local_id = 1;
+  uint32 instanced_modifier_id = 3;
+  uint32 instanced_ability_id = 6;
+  bool is_serverbuff_modifier = 8;
+  uint32 server_buff_uid = 9;
+  int32 modifier_config_local_id = 11;
+  uint32 target_id = 14;
+}

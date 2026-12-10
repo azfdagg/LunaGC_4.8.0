@@ -1,0 +1,7 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.7.0
+message GetQuestLackingResourceReq {
+  uint32 quest_id = 3;
+}

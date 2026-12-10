@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "VisionType.proto";
+
+// 4.7.0
+message SceneEntityDisappearNotify {
+  repeated uint32 entity_list = 6;
+  VisionType disappear_type = 5;
+  uint32 param = 4;
+}

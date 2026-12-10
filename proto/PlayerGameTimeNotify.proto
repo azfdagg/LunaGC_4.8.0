@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (PLANNBMOLKL, CmdId: 5397)
+message PlayerGameTimeNotify {
+  uint32 game_time = 4;
+  uint32 uid = 15;
+}

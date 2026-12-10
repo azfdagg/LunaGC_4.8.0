@@ -1,0 +1,40 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "StopServerInfo.proto";
+
+// 4.7.0
+message GetPlayerTokenRsp {
+  uint32 uid = 4;
+  string account_uid = 9;
+  string server_rand_key = 910;
+  string sign = 414;
+  string country_code = 254;
+  bytes security_cmd_buffer = 3;
+  string client_ip_str = 1950;
+  string token = 2;
+  string psn_id = 1402;
+  uint32 platform_type = 14;
+  uint32 key_id = 720;
+  bool PELBMOHDKHJ = 1292;
+  bool ILGBPPMFHIF = 1962;
+  uint64 secret_key_seed = 13;
+  string client_version_random_key = 678;
+  StopServerInfo stop_server = 875;
+  uint32 channel_id = 259;
+  uint32 reg_platform = 1241;
+  uint32 tag = 1572;
+  string birthday = 1437;
+  int32 retcode = 11;
+  bool is_guest = 211;
+  repeated uint32 finish_collection_id_list = 451;
+  string msg = 12;
+  bool is_proficient_player = 5;
+  uint32 account_type = 1585;
+  bytes extra_bin_data = 113;
+  uint32 sub_channel_id = 141;
+  string secret_key = 91;
+  uint32 blackUidEndTime = 15;
+  uint32 KCFIGJAPNIB = 6;
+  uint32 cloudClientIp = 508;
+}

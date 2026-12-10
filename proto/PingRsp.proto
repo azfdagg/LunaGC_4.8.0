@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+message PingRsp {
+  uint32 LKECBPMCNDA = 6;
+  uint32 EDOEENGNEEO = 7;
+  int32 retcode = 9;
+}

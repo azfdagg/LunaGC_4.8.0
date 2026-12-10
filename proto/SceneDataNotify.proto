@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "MapLayerInfo.proto";
+
+// 4.8.0 (JNFHIEINGOG, CmdId: 8946)
+message SceneDataNotify {
+  MapLayerInfo map_layer_info = 4;
+  repeated string level_config_name_list = 5;
+  repeated uint32 scene_tag_id_list = 7;
+}

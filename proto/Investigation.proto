@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// Version: 4.6.0
+// Obfs: INJKDLOLFNC
+message Investigation {
+	enum State {
+		INVALID = 0;
+		IN_PROGRESS = 1;
+		COMPLETE = 2;
+		REWARD_TAKEN = 3;
+	}
+
+	uint32 id = 6;
+	uint32 total_progress = 8;
+	State state = 9;
+	uint32 progress = 12;
+}

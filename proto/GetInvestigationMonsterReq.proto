@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3943
+// 4.8.0 (CCNHPLPELHD)
+message GetInvestigationMonsterReq {
+  repeated uint32 city_id_list = 9;
+  bool is_for_mark = 10;
+}

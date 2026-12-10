@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarTeam.proto";
+
+// 4.8.0
+// CmdId: 4712
+message AvatarTeamAllDataNotify {
+  map<uint32, AvatarTeam> avatar_team_map = 2;
+  repeated uint64 temp_avatar_guid_list = 4;
+  repeated uint32 backup_avatar_team_order_list = 8;
+}

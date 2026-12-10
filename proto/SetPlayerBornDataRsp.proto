@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21446
+// 4.8.0 (LIAHMNAEDNO)
+message SetPlayerBornDataRsp {
+    int32 retcode = 10;
+}

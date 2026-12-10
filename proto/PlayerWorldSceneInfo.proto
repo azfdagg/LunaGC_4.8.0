@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "MapLayerInfo.proto";
+
+// 4.8.0 (JFEOKKIJCDE)
+message PlayerWorldSceneInfo {
+  bool is_locked = 5;
+  repeated uint32 scene_tag_id_list = 6;
+  uint32 scene_id = 7;
+  MapLayerInfo map_layer_info = 15;
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+message GetScenePointRsp {
+  repeated uint32 DPEGEEMHNAI = 1;
+  int32 retcode = 3;
+  repeated uint32 FCIPKEBNPJO = 4;
+  repeated uint32 NMJPPKMOBCI = 5;
+  bool is_new_player = 6;
+  uint32 OGPMNLEMANI = 7;
+  repeated uint32 CHIGGCDCKGD = 8;
+  repeated uint32 AKJDDBJLNLA = 9;
+  repeated uint32 MHCMJHAPDOM = 10;
+  repeated uint32 AHJKLAKPBGA = 11;
+  uint32 scene_id = 12;
+  repeated uint32 DIPAPJDEGKJ = 14;
+  repeated uint32 IOFPEGKKAJO = 15;
+}

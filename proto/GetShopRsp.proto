@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Shop.proto";
+
+// 4.8.0
+// CmdId: 6030
+message GetShopRsp {
+  int32 retcode = 7;
+  Shop shop = 8;
+}

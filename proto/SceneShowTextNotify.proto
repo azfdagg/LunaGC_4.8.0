@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.7.0
+message SceneShowTextNotify {
+  uint32 text_id = 1;
+  float duration = 2;
+  float MIGDKKAEONI = 7;
+  float MHMOKMHMAKO = 13;
+}

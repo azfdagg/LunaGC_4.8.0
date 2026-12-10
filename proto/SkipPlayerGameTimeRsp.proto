@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.7.0
+message SkipPlayerGameTimeRsp {
+  uint32 client_game_time = 2;
+  int32 retcode = 9;
+  uint32 game_time = 13;
+}

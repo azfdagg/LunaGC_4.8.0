@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2122
+// 4.8.0 (MKLKILMEDOO)
+message UnfreezeGroupLimitNotify {
+  uint32 scene_id = 8;
+  uint32 point_id = 9;
+}
