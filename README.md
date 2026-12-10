@@ -19,9 +19,6 @@
 3. зайти в fiddlerScript и вставить скрипт из файла ниже - Save script. На время входа не закрываем фиддлер.
 - Скрипт находится тут [Это ссылка](https://github.com/azfdagg/LunaGC_4.8.0/blob/main/docs/fiddler_script.txt).
 
-## Хэндбукам можете не верить, они старые. Как и названию сгенерированного файла
-## Ничо не работает кста почти
-
 ## Все что нужно:
 
 - Джаву скачать тут [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
