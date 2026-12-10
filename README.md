@@ -63,16 +63,7 @@
         },
         ...
       },
-      ...
-      "visionOptions": [
         ...
-        {
-          "name": "VISION_LEVEL_LITTLE_REMOTE",
-          "visionRange": 160,
-          "gridWidth": 40
-        },
-        ...
-      ]
     },
     "dispatch": {
       ...
@@ -128,16 +119,7 @@
         },
         ...
       },
-      ...
-      "visionOptions": [
         ...
-        {
-          "name": "VISION_LEVEL_LITTLE_REMOTE",
-          "visionRange": 160,
-          "gridWidth": 40
-        },
-        ...
-      ]
     },
     "dispatch": {
       ...
