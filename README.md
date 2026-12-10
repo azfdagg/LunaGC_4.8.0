@@ -12,8 +12,12 @@
 
 
 ## Вам нужен прокси для этого сервера.
-- Тутор для фиддлера [Видео](https://gi2.pmagickline.xyz/other/tutorials/EN/fiddler.mp4).
-- Скрипт находится тут [Это ссылка](https://github.com/azfdagg/LunaGC_4.8.0/docs/fiddler.txt).
+- Тутор для фиддлера - 
+1. Скачать и установить fiddler.
+2. tools options - HTTPS - Cpature HTTPS CONNECTS - DECRYPT HTTPS traffic - Ignore server certificate errors.
+подтвердить установку сертификата, нажать ок внизу окна.
+3. зайти в fiddlerScript и вставить скрипт из файла ниже - Save script. На время входа не закрываем фиддлер.
+- Скрипт находится тут [Это ссылка](https://github.com/azfdagg/LunaGC_4.8.0/blob/main/docs/fiddler_script.txt).
 
 ## Хэндбукам можете не верить, они старые. Как и названию сгенерированного файла
 ## Ничо не работает кста почти
