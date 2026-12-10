@@ -12,7 +12,7 @@
 
 
 ## Вам нужен прокси для этого сервера.
-- Тутор для фиддлера [Видео](https://gi2.pmagickline.xyz/other/tutorials/EN/fiddler.mp4) to set it up if you don't know how.
+- Тутор для фиддлера [Видео](https://gi2.pmagickline.xyz/other/tutorials/EN/fiddler.mp4).
 - Скрипт находится тут [Это ссылка](https://github.com/azfdagg/LunaGC_4.8.0/docs/fiddler.txt).
 
 ## Хэндбукам можете не верить, они старые. Как и названию сгенерированного файла

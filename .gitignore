@@ -24,3 +24,4 @@ resources/
 Thumbs.db
 desktop.ini
 .DS_Store
+src/main/java/emu/grasscutter/BuildConfig.java
