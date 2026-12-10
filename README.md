@@ -27,7 +27,7 @@
 
 
 | Download link | Package size |
-| :---: | :---: | :---: |
+| :---: | :---: |
 | [GenshinImpact_4.8.0.zip.001](https://autopatchhk.yuanshen.com/client_app/download/pc_zip/20240705190845_sEVV7ebRBuMrOheE/GenshinImpact_4.8.0.zip.001) | 10.0 GB |
 | [GenshinImpact_4.8.0.zip.002](https://autopatchhk.yuanshen.com/client_app/download/pc_zip/20240705190845_sEVV7ebRBuMrOheE/GenshinImpact_4.8.0.zip.002) | 10.0 GB |
 | [GenshinImpact_4.8.0.zip.003](https://autopatchhk.yuanshen.com/client_app/download/pc_zip/20240705190845_sEVV7ebRBuMrOheE/GenshinImpact_4.8.0.zip.003) | 10.0 GB |
